@@ -1,6 +1,8 @@
 package test;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 public class WebsiteTest {
@@ -10,6 +12,9 @@ public class WebsiteTest {
 WebDriver d=new ChromeDriver();
 d.get("https://www.google.com/");
 Thread.sleep(2000);
+
+WebElement signup=d.findElement(By.xpath(""));
+
 
 
 
